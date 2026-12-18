@@ -3918,5 +3918,21 @@
   "http2:GET:XHR:sec-ch-ua:DefaultValueCheck:\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\"": "dval-aabo",
   "http2:GET:Fetch:sec-ch-ua:DefaultValueCheck:\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\"": "dval-aabp",
   "http2:POST:Fetch:sec-ch-ua:DefaultValueCheck:\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\"": "dval-aabq",
-  "http2:POST:XHR:sec-ch-ua:DefaultValueCheck:\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\"": "dval-aabr"
+  "http2:POST:XHR:sec-ch-ua:DefaultValueCheck:\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\"": "dval-aabr",
+  "https:GET:XHR:sec-ch-ua:DefaultValueCheck:\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"": "dval-aabo",
+  "https:GET:Fetch:sec-ch-ua:DefaultValueCheck:\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"": "dval-aabp",
+  "https:POST:Fetch:sec-ch-ua:DefaultValueCheck:\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"": "dval-aabq",
+  "https:POST:XHR:sec-ch-ua:DefaultValueCheck:\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"": "dval-aabr",
+  "http2:GET:XHR:sec-ch-ua:DefaultValueCheck:\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"": "dval-aabs",
+  "http2:GET:Fetch:sec-ch-ua:DefaultValueCheck:\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"": "dval-aabt",
+  "http2:POST:Fetch:sec-ch-ua:DefaultValueCheck:\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"": "dval-aabu",
+  "http2:POST:XHR:sec-ch-ua:DefaultValueCheck:\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"": "dval-aabv",
+  "https:GET:XHR:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aabw",
+  "https:GET:Fetch:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aabx",
+  "https:POST:Fetch:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aaby",
+  "https:POST:XHR:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aabz",
+  "http2:GET:XHR:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aaca",
+  "http2:GET:Fetch:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aacb",
+  "http2:POST:Fetch:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aacc",
+  "http2:POST:XHR:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aacd"
 }

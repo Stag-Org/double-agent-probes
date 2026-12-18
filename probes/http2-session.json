@@ -4,34 +4,68 @@
     "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "sessions"
+      "path": "remoteSettings.headerTableSize"
     },
     "args": [
-      2,
+      65536,
       null
     ]
   },
   {
-    "id": "numr-aabi",
+    "id": "bool-aadg",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "remoteSettings.enablePush"
+    },
+    "args": [
+      false
+    ]
+  },
+  {
+    "id": "numr-aaab",
     "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "remoteSettings.remoteWindowSize"
+      "path": "remoteSettings.initialWindowSize"
     },
     "args": [
-      65535,
+      6291456,
       null
     ]
   },
   {
-    "id": "numr-aabj",
+    "id": "numr-aaac",
     "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "frame.weight"
+      "path": "remoteSettings.maxHeaderListSize"
     },
     "args": [
-      256,
+      262144,
+      null
+    ]
+  },
+  {
+    "id": "strg-aamn",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "remoteSettings.keys"
+    },
+    "args": [
+      "enablePush,headerTableSize,initialWindowSize,maxHeaderListSize"
+    ]
+  },
+  {
+    "id": "numr-aaad",
+    "checkName": "NumberCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "connectionWindowUpdate"
+    },
+    "args": [
+      15663105,
       null
     ]
   },
@@ -58,25 +92,25 @@
     ]
   },
   {
-    "id": "bool-aago",
+    "id": "bool-aadh",
     "checkName": "BooleanCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "frame.flags.END_HEADERS"
     },
     "args": [
-      false
+      true
     ]
   },
   {
-    "id": "bool-aagp",
+    "id": "bool-aadi",
     "checkName": "BooleanCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "frame.flags.PADDED"
     },
     "args": [
-      true
+      false
     ]
   },
   {
@@ -102,6 +136,18 @@
     ]
   },
   {
+    "id": "numr-aaae",
+    "checkName": "NumberCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "frame.weight"
+    },
+    "args": [
+      16,
+      null
+    ]
+  },
+  {
     "id": "numr-aabh",
     "checkName": "NumberCheck",
     "checkType": "Individual",
@@ -110,6 +156,18 @@
     },
     "args": [
       1,
+      null
+    ]
+  },
+  {
+    "id": "numr-aabj",
+    "checkName": "NumberCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "frame.weight"
+    },
+    "args": [
+      256,
       null
     ]
   }

@@ -10462,13 +10462,13 @@
     "checkName": "DefaultValueCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "XHR:accept-encoding",
+      "path": "XHR:sec-ch-ua",
       "protocol": "https",
       "httpMethod": "GET"
     },
     "args": [
       [
-        "gzip, deflate, br, zstd"
+        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
       ]
     ]
   },
@@ -10584,13 +10584,13 @@
     "checkName": "DefaultValueCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "Fetch:accept-encoding",
+      "path": "Fetch:sec-ch-ua",
       "protocol": "https",
-      "httpMethod": "GET"
+      "httpMethod": "POST"
     },
     "args": [
       [
-        "gzip, deflate, br, zstd"
+        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
       ]
     ]
   },
@@ -10706,13 +10706,13 @@
     "checkName": "DefaultValueCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "Fetch:accept-encoding",
-      "protocol": "https",
-      "httpMethod": "POST"
+      "path": "XHR:sec-ch-ua",
+      "protocol": "http2",
+      "httpMethod": "GET"
     },
     "args": [
       [
-        "gzip, deflate, br, zstd"
+        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
       ]
     ]
   },
@@ -10828,13 +10828,13 @@
     "checkName": "DefaultValueCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "XHR:accept-encoding",
-      "protocol": "https",
+      "path": "Fetch:sec-ch-ua",
+      "protocol": "http2",
       "httpMethod": "POST"
     },
     "args": [
       [
-        "gzip, deflate, br, zstd"
+        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
       ]
     ]
   },
@@ -10934,13 +10934,13 @@
     "checkName": "DefaultValueCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "Preflight:accept-encoding",
-      "protocol": "https",
-      "httpMethod": "OPTIONS"
+      "path": "XHR:sec-ch-ua",
+      "protocol": "http2",
+      "httpMethod": "POST"
     },
     "args": [
       [
-        "gzip, deflate, br, zstd"
+        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
       ]
     ]
   },
@@ -11599,197 +11599,17 @@
     ]
   },
   {
-    "id": "dval-aabc",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "XHR:sec-ch-ua",
-      "protocol": "https",
-      "httpMethod": "GET"
-    },
-    "args": [
-      [
-        "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabd",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "Fetch:sec-ch-ua",
-      "protocol": "https",
-      "httpMethod": "GET"
-    },
-    "args": [
-      [
-        "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabe",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "Fetch:sec-ch-ua",
-      "protocol": "https",
-      "httpMethod": "POST"
-    },
-    "args": [
-      [
-        "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabf",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "XHR:sec-ch-ua",
-      "protocol": "https",
-      "httpMethod": "POST"
-    },
-    "args": [
-      [
-        "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabg",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "XHR:sec-ch-ua",
-      "protocol": "http2",
-      "httpMethod": "GET"
-    },
-    "args": [
-      [
-        "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabh",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "Fetch:sec-ch-ua",
-      "protocol": "http2",
-      "httpMethod": "GET"
-    },
-    "args": [
-      [
-        "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabi",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "Fetch:sec-ch-ua",
-      "protocol": "http2",
-      "httpMethod": "POST"
-    },
-    "args": [
-      [
-        "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabj",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "XHR:sec-ch-ua",
-      "protocol": "http2",
-      "httpMethod": "POST"
-    },
-    "args": [
-      [
-        "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabk",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "XHR:sec-ch-ua",
-      "protocol": "https",
-      "httpMethod": "GET"
-    },
-    "args": [
-      [
-        "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabl",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "Fetch:sec-ch-ua",
-      "protocol": "https",
-      "httpMethod": "GET"
-    },
-    "args": [
-      [
-        "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabm",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "Fetch:sec-ch-ua",
-      "protocol": "https",
-      "httpMethod": "POST"
-    },
-    "args": [
-      [
-        "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabn",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "XHR:sec-ch-ua",
-      "protocol": "https",
-      "httpMethod": "POST"
-    },
-    "args": [
-      [
-        "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
-      ]
-    ]
-  },
-  {
     "id": "dval-aabo",
     "checkName": "DefaultValueCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "XHR:sec-ch-ua",
-      "protocol": "http2",
+      "protocol": "https",
       "httpMethod": "GET"
     },
     "args": [
       [
-        "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+        "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
       ]
     ]
   },
@@ -11799,12 +11619,12 @@
     "checkType": "Individual",
     "checkMeta": {
       "path": "Fetch:sec-ch-ua",
-      "protocol": "http2",
+      "protocol": "https",
       "httpMethod": "GET"
     },
     "args": [
       [
-        "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+        "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
       ]
     ]
   },
@@ -11814,12 +11634,12 @@
     "checkType": "Individual",
     "checkMeta": {
       "path": "Fetch:sec-ch-ua",
-      "protocol": "http2",
+      "protocol": "https",
       "httpMethod": "POST"
     },
     "args": [
       [
-        "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+        "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
       ]
     ]
   },
@@ -11829,12 +11649,117 @@
     "checkType": "Individual",
     "checkMeta": {
       "path": "XHR:sec-ch-ua",
+      "protocol": "https",
+      "httpMethod": "POST"
+    },
+    "args": [
+      [
+        "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+      ]
+    ]
+  },
+  {
+    "id": "dval-aabs",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "XHR:sec-ch-ua",
+      "protocol": "http2",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+      ]
+    ]
+  },
+  {
+    "id": "dval-aabt",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "Fetch:sec-ch-ua",
+      "protocol": "http2",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+      ]
+    ]
+  },
+  {
+    "id": "dval-aabu",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "Fetch:sec-ch-ua",
       "protocol": "http2",
       "httpMethod": "POST"
     },
     "args": [
       [
-        "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+        "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+      ]
+    ]
+  },
+  {
+    "id": "dval-aabv",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "XHR:sec-ch-ua",
+      "protocol": "http2",
+      "httpMethod": "POST"
+    },
+    "args": [
+      [
+        "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+      ]
+    ]
+  },
+  {
+    "id": "dval-aabx",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "Fetch:sec-ch-ua",
+      "protocol": "https",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+      ]
+    ]
+  },
+  {
+    "id": "dval-aabz",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "XHR:sec-ch-ua",
+      "protocol": "https",
+      "httpMethod": "POST"
+    },
+    "args": [
+      [
+        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+      ]
+    ]
+  },
+  {
+    "id": "dval-aacb",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "Fetch:sec-ch-ua",
+      "protocol": "http2",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
       ]
     ]
   },

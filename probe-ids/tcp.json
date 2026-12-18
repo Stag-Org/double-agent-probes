@@ -3,5 +3,8 @@
   "time-to-live:ExpectedValueCheck:128": "eval-aaab",
   "window-sizes:ExpectedValueCheck:65535": "evls-aaaa",
   "window-sizes:ExpectedValueCheck:64240,65535": "evls-aaab",
-  "window-sizes:ExpectedValueCheck:8192": "evls-aaac"
+  "window-sizes:ExpectedValueCheck:8192": "evls-aaac",
+  "time-to-live:ExpectedValueCheck:64": "eval-aaaa",
+  "window-sizes:ExpectedValuesCheck:65535": "evls-aaaa",
+  "window-sizes:ExpectedValuesCheck:64240,65535": "evls-aaab"
 }

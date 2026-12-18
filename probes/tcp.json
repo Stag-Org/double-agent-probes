@@ -7,7 +7,7 @@
       "path": "time-to-live"
     },
     "args": [
-      null,
+      64,
       64
     ]
   },
@@ -25,7 +25,7 @@
   },
   {
     "id": "evls-aaaa",
-    "checkName": "ExpectedValueCheck",
+    "checkName": "ExpectedValuesCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "window-sizes"
@@ -39,7 +39,7 @@
   },
   {
     "id": "evls-aaab",
-    "checkName": "ExpectedValueCheck",
+    "checkName": "ExpectedValuesCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "window-sizes"

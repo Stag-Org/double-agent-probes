@@ -66,6 +66,17 @@
     ]
   },
   {
+    "id": "stra-aaab",
+    "checkName": "StringArrayCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "videoSupport.recordingFormats"
+    },
+    "args": [
+      "video/mp4;codecs=avc1"
+    ]
+  },
+  {
     "id": "stra-aaah",
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
@@ -411,10 +422,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.probablyPlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=vp8,opus"
+      "application/vnd.apple.mpegurl;codecs=avc1.42E01E"
     ]
   },
   {
@@ -422,10 +433,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.probablyPlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=vp8,vorbis"
+      "application/vnd.apple.mpegurl;codecs=avc1.42E01F"
     ]
   },
   {
@@ -433,10 +444,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.probablyPlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=vp8.0"
+      "application/vnd.apple.mpegurl;codecs=avc1.4D401F"
     ]
   },
   {
@@ -444,10 +455,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.probablyPlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=vp9"
+      "application/vnd.apple.mpegurl;codecs=avc1.4D4028"
     ]
   },
   {
@@ -455,10 +466,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.probablyPlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=vp9,opus"
+      "application/vnd.apple.mpegurl;codecs=avc1.640028"
     ]
   },
   {
@@ -466,10 +477,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.probablyPlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=vp9,vorbis"
+      "application/vnd.apple.mpegurl;codecs=avc1.640029"
     ]
   },
   {
@@ -477,10 +488,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.probablyPlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=vp9.0"
+      "application/vnd.apple.mpegurl;codecs=mp3"
     ]
   },
   {
@@ -488,10 +499,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.maybePlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "application/ogg"
+      "application/vnd.apple.mpegurl;codecs=mp4a.40.05"
     ]
   },
   {
@@ -499,10 +510,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.maybePlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/3gpp"
+      "application/vnd.apple.mpegurl;codecs=mp4a.40.2"
     ]
   },
   {
@@ -510,10 +521,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.maybePlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/3gpp;codecs=avc1"
+      "application/vnd.apple.mpegurl;codecs=mp4a.40.5"
     ]
   },
   {
@@ -521,10 +532,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.maybePlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/mp4"
+      "application/vnd.apple.mpegurl;codecs=mp4a.69"
     ]
   },
   {
@@ -532,10 +543,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.maybePlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/mp4;codecs=avc1"
+      "application/vnd.apple.mpegurl;codecs=mp4a.6B"
     ]
   },
   {
@@ -543,10 +554,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.maybePlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/ogg"
+      "application/x-mpegurl;codecs=avc1.42E01E"
     ]
   },
   {
@@ -554,21 +565,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.maybePlays"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm"
-    ]
-  },
-  {
-    "id": "stra-aaab",
-    "checkName": "StringArrayCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "videoSupport.recordingFormats"
-    },
-    "args": [
-      "video/mp4;codecs=avc1"
+      "application/x-mpegurl;codecs=avc1.42E01F"
     ]
   },
   {
@@ -576,10 +576,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm"
+      "application/x-mpegurl;codecs=avc1.4D401F"
     ]
   },
   {
@@ -587,10 +587,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=H264"
+      "application/x-mpegurl;codecs=avc1.4D4028"
     ]
   },
   {
@@ -598,10 +598,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=avc1"
+      "application/x-mpegurl;codecs=avc1.640028"
     ]
   },
   {
@@ -609,10 +609,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=avc1.42E01E"
+      "application/x-mpegurl;codecs=avc1.640029"
     ]
   },
   {
@@ -620,10 +620,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=avc1.42E01F"
+      "application/x-mpegurl;codecs=mp3"
     ]
   },
   {
@@ -631,10 +631,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=avc1.4D401F"
+      "application/x-mpegurl;codecs=mp4a.40.05"
     ]
   },
   {
@@ -642,10 +642,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=avc1.4D4028"
+      "application/x-mpegurl;codecs=mp4a.40.2"
     ]
   },
   {
@@ -653,10 +653,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=avc1.640028"
+      "application/x-mpegurl;codecs=mp4a.40.5"
     ]
   },
   {
@@ -664,10 +664,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=avc1.640029"
+      "application/x-mpegurl;codecs=mp4a.69"
     ]
   },
   {
@@ -675,10 +675,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.probablyPlays"
     },
     "args": [
-      "video/webm;codecs=h264"
+      "application/x-mpegurl;codecs=mp4a.6B"
     ]
   },
   {
@@ -686,10 +686,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.maybePlays"
     },
     "args": [
-      "video/webm;codecs=h264,vp8,opus"
+      "application/vnd.apple.mpegurl"
     ]
   },
   {
@@ -697,10 +697,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.maybePlays"
     },
     "args": [
-      "video/webm;codecs=h264,vp9,opus"
+      "application/vnd.apple.mpegurl;codecs=avc1"
     ]
   },
   {
@@ -708,10 +708,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.maybePlays"
     },
     "args": [
-      "video/webm;codecs=opus"
+      "application/x-mpegurl"
     ]
   },
   {
@@ -719,10 +719,10 @@
     "checkName": "StringArrayCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "videoSupport.recordingFormats"
+      "path": "audioSupport.maybePlays"
     },
     "args": [
-      "video/webm;codecs=pcm"
+      "application/x-mpegurl;codecs=avc1"
     ]
   },
   {
@@ -1130,6 +1130,17 @@
     },
     "args": [
       "90000-video/VP9"
+    ]
+  },
+  {
+    "id": "stra-aabe",
+    "checkName": "StringArrayCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "videoSupport.probablyPlays"
+    },
+    "args": [
+      "video/x-matroska;codecs=mp4a.6B"
     ]
   },
   {

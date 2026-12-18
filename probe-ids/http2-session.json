@@ -9,5 +9,14 @@
   "frame.flags.RESERVED5:BooleanCheck:value=false": "bool-aagq",
   "frame.flags.PRIORITY:BooleanCheck:value=true": "bool-aagr",
   "sessions:NumberCheck:2": "numr-aaaa",
-  "sessions:NumberCheck:3": "numr-aaab"
+  "sessions:NumberCheck:3": "numr-aaab",
+  "remoteSettings.headerTableSize:NumberCheck:65536": "numr-aaaa",
+  "remoteSettings.enablePush:BooleanCheck:value=false": "bool-aadg",
+  "remoteSettings.initialWindowSize:NumberCheck:6291456": "numr-aaab",
+  "remoteSettings.maxHeaderListSize:NumberCheck:262144": "numr-aaac",
+  "remoteSettings.keys:StringCheck:enablePush,headerTableSize,initialWindowSize,maxHeaderListSize": "strg-aamn",
+  "connectionWindowUpdate:NumberCheck:15663105": "numr-aaad",
+  "frame.flags.END_HEADERS:BooleanCheck:value=true": "bool-aadh",
+  "frame.flags.PADDED:BooleanCheck:value=false": "bool-aadi",
+  "frame.weight:NumberCheck:16": "numr-aaae"
 }
