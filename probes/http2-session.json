@@ -1,5 +1,17 @@
 [
   {
+    "id": "numr-aabh",
+    "checkName": "NumberCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "sessions"
+    },
+    "args": [
+      1,
+      null
+    ]
+  },
+  {
     "id": "numr-aaaa",
     "checkName": "NumberCheck",
     "checkType": "Individual",
@@ -136,6 +148,17 @@
     ]
   },
   {
+    "id": "strg-akgw",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "settingsFrame"
+    },
+    "args": [
+      "1:65536;2:0;4:6291456;6:262144"
+    ]
+  },
+  {
     "id": "numr-aaae",
     "checkName": "NumberCheck",
     "checkType": "Individual",
@@ -148,15 +171,71 @@
     ]
   },
   {
-    "id": "numr-aabh",
+    "id": "numr-aabx",
     "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "sessions"
+      "path": "frame.priority.weight"
     },
     "args": [
-      1,
+      256,
       null
+    ]
+  },
+  {
+    "id": "numr-aaby",
+    "checkName": "NumberCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "frame.priority.dependency"
+    },
+    "args": [
+      0,
+      null
+    ]
+  },
+  {
+    "id": "bool-abqd",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "frame.priority.exclusive"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "strg-akgx",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "frame.pseudoHeaderOrder"
+    },
+    "args": [
+      ":method,:authority,:scheme,:path"
+    ]
+  },
+  {
+    "id": "strg-akgy",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "akamaiFingerprint"
+    },
+    "args": [
+      "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p"
+    ]
+  },
+  {
+    "id": "strg-akgz",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "openingFrames"
+    },
+    "args": [
+      "SETTINGS,WINDOW_UPDATE,HEADERS:1,SETTINGS(ACK)"
     ]
   },
   {

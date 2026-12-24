@@ -1,0 +1,1355 @@
+[
+  {
+    "id": "bool-abkw",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Academy Engraved LET"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abkx",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:American Typewriter"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abky",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Apple Chancery"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abkz",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Apple Color Emoji"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abla",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Apple SD Gothic Neo"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablb",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:AVENIR"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablc",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Ayuthaya"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abld",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Bangla Sangam MN"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-able",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Baskerville"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablf",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Big Caslon"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablg",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Bodoni 72"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablh",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Bodoni 72 Oldstyle"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abli",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Bodoni 72 Smallcaps"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablj",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Bradley Hand"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablk",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Brush Script MT"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abll",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Chalkboard"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablm",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Chalkboard SE"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abln",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Chalkduster"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablo",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Cochin"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablp",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Copperplate"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablq",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Didot"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablr",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Euphemia UCAS"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abls",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Futura"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablt",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Geeza Pro"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablu",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Gill Sans"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablv",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Gujarati Sangam MN"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablw",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Gurmukhi MN"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablx",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Heiti SC"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ably",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Heiti TC"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-ablz",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Hiragino Kaku Gothic ProN"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abma",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Hiragino Mincho ProN"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmb",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Hoefler Text"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmc",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Kailasa"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmd",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Kannada Sangam MN"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abme",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Krungthep"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmf",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Malayalam Sangam MN"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmg",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Marion"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmh",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Marker Felt"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmi",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Nadeem"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmj",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Noteworthy"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmk",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:OPTIMA"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abml",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Oriya Sangam MN"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmm",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Papyrus"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmn",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Party LET"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmo",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Plantagenet Cherokee"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmp",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Rockwell"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmq",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Savoye LET"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmr",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Sinhala Sangam MN"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abms",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Skia"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmt",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Snell Roundhand"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmu",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Tamil Sangam MN"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmv",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Telugu Sangam MN"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmw",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Thonburi"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmx",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Zapfino"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmy",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Andale Mono"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnb",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Arial Hebrew"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnd",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Arial Rounded MT Bold"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abne",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Arial Unicode MS"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abni",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Geneva"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnl",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Helvetica Neue"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnn",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:LUCIDA GRANDE"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnp",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Monaco"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnq",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Palatino"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnx",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Wingdings 2"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abny",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Wingdings 3"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abmz",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Arial"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abna",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Arial Black"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnc",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Arial Narrow"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnf",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Comic Sans MS"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abng",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Courier"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnh",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Courier New"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnj",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Georgia"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnk",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Helvetica"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnm",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Impact"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abno",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Microsoft Sans Serif"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnr",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Tahoma"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abns",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Times"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnt",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Times New Roman"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnu",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Trebuchet MS"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnv",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Verdana"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnw",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Wingdings"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abnz",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:OSAKA"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-aboa",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Candara"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abob",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Constantia"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-aboc",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Corbel"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abod",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Ebrima"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-aboe",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Gabriola"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abof",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Malgun Gothic"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abog",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Marlett"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-aboh",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Microsoft Himalaya"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-aboi",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Microsoft JhengHei"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-aboj",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Microsoft New Tai Lue"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abok",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Microsoft PhagsPa"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abol",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Microsoft Tai Le"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abom",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Microsoft YaHei"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abon",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Microsoft Yi Baiti"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-aboo",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:MingLiU_HKSCS-ExtB"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abop",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:MingLiU-ExtB"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-aboq",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Mongolian Baiti"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abor",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:MS UI Gothic"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abos",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:MV Boli"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abot",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:NSimSun"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abou",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:PMingLiU-ExtB"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abov",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:SimSun"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abow",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:SimSun-ExtB"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abox",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Sylfaen"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-aboy",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Calibri"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-aboz",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Cambria"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpa",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Cambria Math"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpb",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Consolas"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpc",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Lucida Console"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpd",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Lucida Sans Unicode"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpe",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:MS Gothic"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpf",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:MS PGothic"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpg",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:MS Sans Serif"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abph",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:MS Serif"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpi",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Palatino Linotype"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpj",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Segoe Print"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpk",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Segoe Script"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpl",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Segoe UI"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpm",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Segoe UI Light"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpn",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Segoe UI Semibold"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpo",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "font:Segoe UI Symbol"
+    },
+    "args": [
+      true
+    ]
+  }
+]

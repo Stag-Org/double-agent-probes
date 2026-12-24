@@ -1,4 +1,17 @@
 {
   "[object Object]:SessionFingerprintCheck": "sfng-aaaa",
-  "[object Object]:UniqueFingerprintCheck": "gfng-aaaa"
+  "[object Object]:UniqueFingerprintCheck": "gfng-aaaa",
+  "coherence:screen.availWithinScreen:BooleanCheck:value=true": "bool-abkk",
+  "coherence:memory.deviceMemoryIsPowerOfTwo:BooleanCheck:value=true": "bool-abkl",
+  "coherence:cores.isPositiveInteger:BooleanCheck:value=true": "bool-abkm",
+  "coherence:gpu.matchesOs:BooleanCheck:value=true": "bool-abkn",
+  "coherence:gpu.vendorMatchesRenderer:BooleanCheck:value=true": "bool-abko",
+  "coherence:memory.jsHeapSizeLimit:StringCheck:3760000000": "strg-ajxf",
+  "coherence:languages.firstIsLanguage:BooleanCheck:value=true": "bool-abkp",
+  "coherence:intl.timeZoneMatchesOffset:BooleanCheck:value=true": "bool-abkq",
+  "coherence:intl.localeMatchesLanguage:BooleanCheck:value=true": "bool-abkr",
+  "coherence:window.withinScreen:BooleanCheck:value=true": "bool-abks",
+  "coherence:window.innerWithinOuter:BooleanCheck:value=true": "bool-abkt",
+  "coherence:window.hasBrowserUi:BooleanCheck:value=true": "bool-abku",
+  "coherence:gpu.matchesOs:BooleanCheck:value=false": "bool-abkv"
 }

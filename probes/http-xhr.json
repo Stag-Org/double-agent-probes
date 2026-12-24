@@ -1,5 +1,255 @@
 [
   {
+    "id": "numr-aabr",
+    "checkName": "NumberCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "httpMethod": "GET",
+      "protocol": "http",
+      "path": "none:preflightRequests"
+    },
+    "args": [
+      0,
+      null
+    ]
+  },
+  {
+    "id": "numr-aabs",
+    "checkName": "NumberCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "httpMethod": "GET",
+      "protocol": "https",
+      "path": "none:preflightRequests"
+    },
+    "args": [
+      0,
+      null
+    ]
+  },
+  {
+    "id": "numr-aabt",
+    "checkName": "NumberCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "httpMethod": "GET",
+      "protocol": "http2",
+      "path": "none:preflightRequests"
+    },
+    "args": [
+      0,
+      null
+    ]
+  },
+  {
+    "id": "numr-aabu",
+    "checkName": "NumberCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "httpMethod": "POST",
+      "protocol": "http",
+      "path": "none:preflightRequests"
+    },
+    "args": [
+      0,
+      null
+    ]
+  },
+  {
+    "id": "numr-aabv",
+    "checkName": "NumberCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "httpMethod": "POST",
+      "protocol": "https",
+      "path": "none:preflightRequests"
+    },
+    "args": [
+      0,
+      null
+    ]
+  },
+  {
+    "id": "numr-aabw",
+    "checkName": "NumberCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "httpMethod": "POST",
+      "protocol": "http2",
+      "path": "none:preflightRequests"
+    },
+    "args": [
+      0,
+      null
+    ]
+  },
+  {
+    "id": "strc-aahq",
+    "checkName": "StringCaseCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "via",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      "Via"
+    ]
+  },
+  {
+    "id": "strc-aadu",
+    "checkName": "StringCaseCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "cache-control",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      "Cache-Control"
+    ]
+  },
+  {
+    "id": "aord-ahns",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "headers:none:XHR:direct:nocookie:host",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        [],
+        [
+          "accept-encoding",
+          "via",
+          "cache-control",
+          "connection"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "aord-ahnt",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "headers:none:XHR:direct:nocookie:accept-encoding",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        [
+          "host"
+        ],
+        [
+          "via",
+          "cache-control",
+          "connection"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "aord-ahnu",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "headers:none:XHR:direct:nocookie:via",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        [
+          "host",
+          "accept-encoding"
+        ],
+        [
+          "cache-control",
+          "connection"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "aord-ahnv",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "headers:none:XHR:direct:nocookie:cache-control",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        [
+          "host",
+          "accept-encoding",
+          "via"
+        ],
+        [
+          "connection"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "aord-ahnw",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "headers:none:XHR:direct:nocookie:connection",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        [
+          "host",
+          "accept-encoding",
+          "via",
+          "cache-control"
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "id": "dval-aavl",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "XHR:accept",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "*/*",
+        "application/json, text/plain, */*"
+      ]
+    ]
+  },
+  {
+    "id": "dval-aavm",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "XHR:accept-encoding",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "gzip, deflate",
+        "gzip, deflate, zstd"
+      ]
+    ]
+  },
+  {
     "id": "numr-aaah",
     "checkName": "NumberCheck",
     "checkType": "Individual",
@@ -10066,36 +10316,6 @@
     ]
   },
   {
-    "id": "dval-aamm",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "XHR:accept",
-      "protocol": "http",
-      "httpMethod": "GET"
-    },
-    "args": [
-      [
-        "application/json, text/plain, */*"
-      ]
-    ]
-  },
-  {
-    "id": "dval-aamn",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "XHR:accept-encoding",
-      "protocol": "http",
-      "httpMethod": "GET"
-    },
-    "args": [
-      [
-        "gzip, deflate"
-      ]
-    ]
-  },
-  {
     "id": "dval-aamo",
     "checkName": "DefaultValueCheck",
     "checkType": "Individual",
@@ -11599,6 +11819,81 @@
     ]
   },
   {
+    "id": "dval-aabx",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "Fetch:sec-ch-ua",
+      "protocol": "https",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+      ]
+    ]
+  },
+  {
+    "id": "dval-aabz",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "XHR:sec-ch-ua",
+      "protocol": "https",
+      "httpMethod": "POST"
+    },
+    "args": [
+      [
+        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+      ]
+    ]
+  },
+  {
+    "id": "dval-aacb",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "Fetch:sec-ch-ua",
+      "protocol": "http2",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+      ]
+    ]
+  },
+  {
+    "id": "dval-aamm",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "XHR:accept",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "application/json, text/plain, */*"
+      ]
+    ]
+  },
+  {
+    "id": "dval-aamn",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "XHR:accept-encoding",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "gzip, deflate"
+      ]
+    ]
+  },
+  {
     "id": "dval-aabo",
     "checkName": "DefaultValueCheck",
     "checkType": "Individual",
@@ -11715,51 +12010,6 @@
     "args": [
       [
         "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabx",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "Fetch:sec-ch-ua",
-      "protocol": "https",
-      "httpMethod": "GET"
-    },
-    "args": [
-      [
-        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aabz",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "XHR:sec-ch-ua",
-      "protocol": "https",
-      "httpMethod": "POST"
-    },
-    "args": [
-      [
-        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-      ]
-    ]
-  },
-  {
-    "id": "dval-aacb",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "Fetch:sec-ch-ua",
-      "protocol": "http2",
-      "httpMethod": "GET"
-    },
-    "args": [
-      [
-        "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
       ]
     ]
   },

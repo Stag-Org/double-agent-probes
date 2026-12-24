@@ -6,5 +6,9 @@
   "window-sizes:ExpectedValueCheck:8192": "evls-aaac",
   "time-to-live:ExpectedValueCheck:64": "eval-aaaa",
   "window-sizes:ExpectedValuesCheck:65535": "evls-aaaa",
-  "window-sizes:ExpectedValuesCheck:64240,65535": "evls-aaab"
+  "window-sizes:ExpectedValuesCheck:64240,65535": "evls-aaab",
+  "time-to-live:ExpectedValuesCheck:64": "evls-aaae",
+  "time-to-live:ExpectedValuesCheck:128": "evls-aaaf",
+  "syn-options:ExpectedValuesCheck:mss,nop,wscale,nop,nop,TS,sackOK,eol": "evls-aaag",
+  "syn-options:ExpectedValuesCheck:mss,nop,wscale,nop,nop,sackOK": "evls-aaah"
 }

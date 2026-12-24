@@ -3934,5 +3934,19 @@
   "http2:GET:XHR:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aaca",
   "http2:GET:Fetch:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aacb",
   "http2:POST:Fetch:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aacc",
-  "http2:POST:XHR:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aacd"
+  "http2:POST:XHR:sec-ch-ua:DefaultValueCheck:\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"": "dval-aacd",
+  "http:GET:none:preflightRequests:NumberCheck:0": "numr-aabr",
+  "https:GET:none:preflightRequests:NumberCheck:0": "numr-aabs",
+  "http2:GET:none:preflightRequests:NumberCheck:0": "numr-aabt",
+  "http:POST:none:preflightRequests:NumberCheck:0": "numr-aabu",
+  "https:POST:none:preflightRequests:NumberCheck:0": "numr-aabv",
+  "http2:POST:none:preflightRequests:NumberCheck:0": "numr-aabw",
+  "http:GET:cache-control:StringCaseCheck:Cache-Control": "strc-aadu",
+  "http:GET:headers:none:XHR:direct:nocookie:host:ArrayOrderIndexCheck:;accept-encoding,via,cache-control,connection": "aord-ahns",
+  "http:GET:headers:none:XHR:direct:nocookie:accept-encoding:ArrayOrderIndexCheck:host;via,cache-control,connection": "aord-ahnt",
+  "http:GET:headers:none:XHR:direct:nocookie:via:ArrayOrderIndexCheck:host,accept-encoding;cache-control,connection": "aord-ahnu",
+  "http:GET:headers:none:XHR:direct:nocookie:cache-control:ArrayOrderIndexCheck:host,accept-encoding,via;connection": "aord-ahnv",
+  "http:GET:headers:none:XHR:direct:nocookie:connection:ArrayOrderIndexCheck:host,accept-encoding,via,cache-control;": "aord-ahnw",
+  "http:GET:XHR:accept:DefaultValueCheck:*/*&application/json, text/plain, */*": "dval-aavl",
+  "http:GET:XHR:accept-encoding:DefaultValueCheck:gzip, deflate&gzip, deflate, zstd": "dval-aavm"
 }

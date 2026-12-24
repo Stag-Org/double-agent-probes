@@ -278,5 +278,18 @@
   "https:GET:headers:cross-site:WebsocketUpgrade:direct:nocookie:accept-language:ArrayOrderIndexCheck:host,connection,pragma,cache-control,user-agent,upgrade,origin,sec-websocket-version,accept-encoding;sec-websocket-key,sec-websocket-extensions": "aord-abpb",
   "https:GET:headers:cross-site:WebsocketUpgrade:direct:nocookie:sec-websocket-key:ArrayOrderIndexCheck:host,connection,pragma,cache-control,user-agent,upgrade,origin,sec-websocket-version,accept-encoding,accept-language;sec-websocket-extensions": "aord-abpc",
   "https:GET:headers:cross-site:WebsocketUpgrade:direct:nocookie:sec-websocket-extensions:ArrayOrderIndexCheck:host,connection,pragma,cache-control,user-agent,upgrade,origin,sec-websocket-version,accept-encoding,accept-language,sec-websocket-key;": "aord-abpd",
-  "https:GET:WebsocketUpgrade:accept-encoding:DefaultValueCheck:gzip, deflate, br, zstd": "dval-aabu"
+  "https:GET:WebsocketUpgrade:accept-encoding:DefaultValueCheck:gzip, deflate, br, zstd": "dval-aabu",
+  "http:GET:accept:StringCaseCheck:Accept": "strc-aadr",
+  "http:GET:via:StringCaseCheck:Via": "strc-aads",
+  "http:GET:x-forwarded-for:StringCaseCheck:X-Forwarded-For": "strc-aadt",
+  "http:GET:headers:none:WebsocketUpgrade:direct:nocookie:host:ArrayOrderIndexCheck:;user-agent,accept-encoding,accept,via,cache-control,connection": "aord-adyk",
+  "http:GET:headers:none:WebsocketUpgrade:direct:nocookie:user-agent:ArrayOrderIndexCheck:host;accept-encoding,accept,via,cache-control,connection": "aord-adyl",
+  "http:GET:headers:none:WebsocketUpgrade:direct:nocookie:accept-encoding:ArrayOrderIndexCheck:host,user-agent;accept,via,cache-control,connection": "aord-adym",
+  "http:GET:headers:none:WebsocketUpgrade:direct:nocookie:accept:ArrayOrderIndexCheck:host,user-agent,accept-encoding;via,cache-control,connection": "aord-adyn",
+  "http:GET:headers:none:WebsocketUpgrade:direct:nocookie:via:ArrayOrderIndexCheck:host,user-agent,accept-encoding,accept;cache-control,connection": "aord-adyo",
+  "http:GET:headers:none:WebsocketUpgrade:direct:nocookie:cache-control:ArrayOrderIndexCheck:host,user-agent,accept-encoding,accept,via;connection": "aord-adyp",
+  "http:GET:headers:none:WebsocketUpgrade:direct:nocookie:connection:ArrayOrderIndexCheck:host,user-agent,accept-encoding,accept,via,cache-control;": "aord-adyq",
+  "http:GET:WebsocketUpgrade:connection:DefaultValueCheck:Upgrade&keep-alive": "dval-aavi",
+  "http:GET:WebsocketUpgrade:accept-encoding:DefaultValueCheck:gzip, deflate&gzip, deflate, zstd": "dval-aavj",
+  "http:GET:WebsocketUpgrade:accept:DefaultValueCheck:*/*": "dval-aavk"
 }

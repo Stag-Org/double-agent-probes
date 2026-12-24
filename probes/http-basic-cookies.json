@@ -5022,5 +5022,2569 @@
         "httpProtocol": "https"
       }
     ]
+  },
+  {
+    "id": "rcoo-aade",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-SameDomain--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-SameDomain--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "rcoo-aadf",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SameDomain--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SameDomain--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "rcoo-aadg",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-SameDomain--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-SameDomain--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "rcoo-aadh",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-SameDomain--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-SameDomain--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpAssetHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "rcoo-aadi",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SameDomain--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SameDomain--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpAssetHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "rcoo-aadj",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-SameDomain--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-SameDomain--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpAssetHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "rcoo-aadk",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-SameDomain--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-SameDomain--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "rcoo-aadl",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SameDomain--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SameDomain--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "rcoo-aadm",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-SameDomain--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-SameDomain--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "rcoo-aadn",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--SameSiteNone-Secure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--SameSiteNone-Secure",
+        "previouslyCreated": false,
+        "attributes": [
+          "SameSite=None",
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "rcoo-aado",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "rcoo-aadp",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--SameSiteNone-Secure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--SameSiteNone-Secure",
+        "previouslyCreated": false,
+        "attributes": [
+          "SameSite=None",
+          "Secure"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "rcoo-aadq",
+    "checkName": "ReadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagc",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SameDomain--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SameDomain--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagd",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SameDomain--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SameDomain--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpAssetHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aage",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SameDomain--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SameDomain--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagf",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SameDomain--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SameDomain--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagg",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SameDomain--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SameDomain--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpAssetHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagh",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SameDomain--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SameDomain--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagi",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-SameDomain--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-SameDomain--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagj",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-SameDomain--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-SameDomain--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpAssetHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagk",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-SameDomain--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-SameDomain--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagl",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-SameDomain--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-SameDomain--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagm",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-SameDomain--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-SameDomain--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpAssetHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagn",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-SameDomain--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-SameDomain--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aago",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "http-SameDomain--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "http-SameDomain--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagp",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "http-SameDomain--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "http-SameDomain--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpAssetHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagq",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "http-SameDomain--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "http-SameDomain--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagr",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SameDomain--HostPrefix-WithDomain"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SameDomain--HostPrefix-WithDomain",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/",
+          "Domain=MainDomain"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aags",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SameDomain--HostPrefix-WithDomain"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SameDomain--HostPrefix-WithDomain",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/",
+          "Domain=MainDomain"
+        ]
+      },
+      {
+        "getter": "HttpAssetHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagt",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SameDomain--HostPrefix-WithDomain"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SameDomain--HostPrefix-WithDomain",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/",
+          "Domain=MainDomain"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagu",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-CrossDomainRedirect--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-CrossDomainRedirect--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagv",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-CrossDomainRedirect--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-CrossDomainRedirect--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagw",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-CrossDomainRedirect--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-CrossDomainRedirect--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagx",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-CrossDomainRedirect--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-CrossDomainRedirect--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagy",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "http-CrossDomainRedirect--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "http-CrossDomainRedirect--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aagz",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SubDomainRedirect--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SubDomainRedirect--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaha",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SubDomainRedirect--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SubDomainRedirect--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahb",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-SubDomainRedirect--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-SubDomainRedirect--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahc",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-SubDomainRedirect--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-SubDomainRedirect--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahd",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "http-SubDomainRedirect--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "http-SubDomainRedirect--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahe",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SubDomainRedirect--HostPrefix-WithDomain"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SubDomainRedirect--HostPrefix-WithDomain",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/",
+          "Domain=MainDomain"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahf",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SubDomain--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SubDomain--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahg",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SubDomain--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SubDomain--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahh",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-SubDomain--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-SubDomain--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahi",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-SubDomain--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-SubDomain--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahj",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "http-SubDomain--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "http-SubDomain--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahk",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-SubDomain--HostPrefix-WithDomain"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-SubDomain--HostPrefix-WithDomain",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/",
+          "Domain=MainDomain"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahl",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-CrossDomain--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-CrossDomain--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahm",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-http-CrossDomain--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-http-CrossDomain--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahn",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-CrossDomain--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-CrossDomain--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaho",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-http-CrossDomain--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-http-CrossDomain--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahp",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "http-CrossDomain--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "http-CrossDomain--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "http"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahq",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SameDomain--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SameDomain--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahr",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SameDomain--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SameDomain--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpAssetHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahs",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SameDomain--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SameDomain--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaht",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-SameDomain--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-SameDomain--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahu",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-SameDomain--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-SameDomain--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpAssetHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahv",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-SameDomain--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-SameDomain--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahw",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SameDomain--HostPrefix-WithDomain"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SameDomain--HostPrefix-WithDomain",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/",
+          "Domain=MainDomain"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahx",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SameDomain--HostPrefix-WithDomain"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SameDomain--HostPrefix-WithDomain",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/",
+          "Domain=MainDomain"
+        ]
+      },
+      {
+        "getter": "HttpAssetHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahy",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SameDomain--HostPrefix-WithDomain"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SameDomain--HostPrefix-WithDomain",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/",
+          "Domain=MainDomain"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aahz",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-CrossDomainRedirect--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-CrossDomainRedirect--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaia",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-CrossDomainRedirect--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-CrossDomainRedirect--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaib",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-CrossDomainRedirect--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-CrossDomainRedirect--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaic",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-CrossDomainRedirect--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-CrossDomainRedirect--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaid",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-CrossDomainRedirect--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-CrossDomainRedirect--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaie",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SubDomainRedirect--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SubDomainRedirect--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaif",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SubDomainRedirect--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SubDomainRedirect--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaig",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-SubDomainRedirect--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-SubDomainRedirect--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaih",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-SubDomainRedirect--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-SubDomainRedirect--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaii",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-SubDomainRedirect--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-SubDomainRedirect--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaij",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SubDomainRedirect--HostPrefix-WithDomain"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SubDomainRedirect--HostPrefix-WithDomain",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/",
+          "Domain=MainDomain"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaik",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SubDomain--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SubDomain--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aail",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SubDomain--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SubDomain--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaim",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-SubDomain--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-SubDomain--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aain",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-SubDomain--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-SubDomain--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaio",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-SubDomain--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-SubDomain--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaip",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-SubDomain--HostPrefix-WithDomain"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-SubDomain--HostPrefix-WithDomain",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/",
+          "Domain=MainDomain"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaiq",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-CrossDomain--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-CrossDomain--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aair",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-CrossDomain--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-CrossDomain--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aais",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-CrossDomain--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-CrossDomain--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aait",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-CrossDomain--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-CrossDomain--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaiu",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-CrossDomain--Partitioned"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-CrossDomain--Partitioned",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "SameSite=None",
+          "Partitioned",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaiv",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--Basic"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--Basic",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaiw",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--Basic"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--Basic",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaix",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--ToBeExpired"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--ToBeExpired",
+        "previouslyCreated": true,
+        "attributes": [
+          "expires=[PAST DATE]"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaiy",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--ToBeExpired"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--ToBeExpired",
+        "previouslyCreated": true,
+        "attributes": [
+          "expires=[PAST DATE]"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaiz",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--Secure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--Secure",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaja",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--Secure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--Secure",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajb",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--HttpOnly"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--HttpOnly",
+        "previouslyCreated": false,
+        "attributes": [
+          "HttpOnly"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajc",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--HttpOnly"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--HttpOnly",
+        "previouslyCreated": false,
+        "attributes": [
+          "HttpOnly"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajd",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--Expired"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--Expired",
+        "previouslyCreated": false,
+        "attributes": [
+          "expires=[PAST DATE]"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaje",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--Expired"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--Expired",
+        "previouslyCreated": false,
+        "attributes": [
+          "expires=[PAST DATE]"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajf",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--SameSiteLax"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--SameSiteLax",
+        "previouslyCreated": false,
+        "attributes": [
+          "SameSite=Lax"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajg",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--SameSiteLax"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--SameSiteLax",
+        "previouslyCreated": false,
+        "attributes": [
+          "SameSite=Lax"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajh",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--SameSiteLax-Secure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--SameSiteLax-Secure",
+        "previouslyCreated": false,
+        "attributes": [
+          "SameSite=Lax",
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaji",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--SameSiteLax-Secure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--SameSiteLax-Secure",
+        "previouslyCreated": false,
+        "attributes": [
+          "SameSite=Lax",
+          "Secure"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajj",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--SameSiteStrict"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--SameSiteStrict",
+        "previouslyCreated": false,
+        "attributes": [
+          "SameSite=Strict"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajk",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--SameSiteStrict"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--SameSiteStrict",
+        "previouslyCreated": false,
+        "attributes": [
+          "SameSite=Strict"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajl",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--SameSiteStrict-Secure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--SameSiteStrict-Secure",
+        "previouslyCreated": false,
+        "attributes": [
+          "SameSite=Strict",
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajm",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--SameSiteStrict-Secure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--SameSiteStrict-Secure",
+        "previouslyCreated": false,
+        "attributes": [
+          "SameSite=Strict",
+          "Secure"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajn",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--SameSiteNone"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--SameSiteNone",
+        "previouslyCreated": false,
+        "attributes": [
+          "SameSite=None"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajo",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--SameSiteNone"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--SameSiteNone",
+        "previouslyCreated": false,
+        "attributes": [
+          "SameSite=None"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajp",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--RootPath-Secure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--RootPath-Secure",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajq",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "https-ThirdPartyIframe--RootPath-Secure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "https-ThirdPartyIframe--RootPath-Secure",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajr",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-ThirdPartyIframe--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-ThirdPartyIframe--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajs",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-ThirdPartyIframe--HostPrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-ThirdPartyIframe--HostPrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure",
+          "Path=/"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajt",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-ThirdPartyIframe--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-ThirdPartyIframe--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aaju",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Host-https-ThirdPartyIframe--HostPrefix-NoPath"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Host-https-ThirdPartyIframe--HostPrefix-NoPath",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajv",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-ThirdPartyIframe--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-ThirdPartyIframe--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajw",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-ThirdPartyIframe--SecurePrefix"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-ThirdPartyIframe--SecurePrefix",
+        "previouslyCreated": false,
+        "attributes": [
+          "Secure"
+        ]
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajx",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-ThirdPartyIframe--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-ThirdPartyIframe--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "HttpHeader",
+        "httpProtocol": "https"
+      }
+    ]
+  },
+  {
+    "id": "ucoo-aajy",
+    "checkName": "UnreadableCookieCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "__Secure-https-ThirdPartyIframe--SecurePrefix-NotSecure"
+    },
+    "args": [
+      {
+        "setter": "HttpHeader",
+        "name": "__Secure-https-ThirdPartyIframe--SecurePrefix-NotSecure",
+        "previouslyCreated": false,
+        "attributes": []
+      },
+      {
+        "getter": "JsScript",
+        "httpProtocol": "https"
+      }
+    ]
   }
 ]

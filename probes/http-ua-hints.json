@@ -1,0 +1,475 @@
+[
+  {
+    "id": "strg-akfu",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:https:CrossDomain:Stylesheet:/style.css"
+    },
+    "args": [
+      "sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akfv",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:https:SubDomain:Stylesheet:/style.css"
+    },
+    "args": [
+      "sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akfw",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:https:SubDomain:Image:/img.png"
+    },
+    "args": [
+      "sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akfx",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:https:CrossDomain:Image:/img.png"
+    },
+    "args": [
+      "sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akfy",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:https:CrossDomain:Document:/iframe"
+    },
+    "args": [
+      "sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akga",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:https:CrossDomain:Document:/save"
+    },
+    "args": [
+      "sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akge",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:SubDomain:Stylesheet:/style.css"
+    },
+    "args": [
+      "sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgf",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:SubDomain:Image:/img.png"
+    },
+    "args": [
+      "sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgg",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:CrossDomain:Stylesheet:/style.css"
+    },
+    "args": [
+      "sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgh",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:CrossDomain:Image:/img.png"
+    },
+    "args": [
+      "sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgi",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:CrossDomain:Document:/iframe"
+    },
+    "args": [
+      "sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgk",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:CrossDomain:Document:/save"
+    },
+    "args": [
+      "sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "bool-abpq",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "userAgent.brandVersion"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpr",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "userAgent.platform"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abps",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "userAgent.mobile"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpt",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "matchesJs:sec-ch-ua"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpu",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "matchesJs:sec-ch-ua-full-version-list"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpv",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "matchesJs:sec-ch-ua-mobile"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpw",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "matchesJs:sec-ch-ua-platform"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpx",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "matchesJs:sec-ch-ua-platform-version"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpy",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "matchesJs:sec-ch-ua-arch"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abpz",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "matchesJs:sec-ch-ua-bitness"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abqa",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "matchesJs:sec-ch-ua-model"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abqb",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "matchesJs:sec-ch-ua-wow64"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "strg-akgn",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:https:MainDomain:Stylesheet:/style.css"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-form-factors,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width | sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgo",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:https:MainDomain:Image:/img.png"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-form-factors,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width | sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgp",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:https:MainDomain:Document:/save"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-form-factors,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width"
+    ]
+  },
+  {
+    "id": "strg-akgq",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:MainDomain:Document:/"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-form-factors,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width | sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgr",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:MainDomain:Stylesheet:/style.css"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-form-factors,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width | sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgs",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:MainDomain:Image:/img.png"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-form-factors,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width | sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgt",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:MainDomain:Document:/save"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-form-factors,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width"
+    ]
+  },
+  {
+    "id": "strg-akgu",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "js.keys"
+    },
+    "args": [
+      "architecture,bitness,brands,formFactors,fullVersionList,mobile,model,platform,platformVersion,uaFullVersion,wow64"
+    ]
+  },
+  {
+    "id": "strg-akgv",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "js.formFactors"
+    },
+    "args": [
+      "Desktop"
+    ]
+  },
+  {
+    "id": "bool-abqc",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "matchesJs:sec-ch-ua-form-factors"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "strg-akfs",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:https:MainDomain:Stylesheet:/style.css"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width | sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akft",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:https:MainDomain:Image:/img.png"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width | sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akfz",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:https:MainDomain:Document:/save"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width"
+    ]
+  },
+  {
+    "id": "strg-akgb",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:MainDomain:Document:/"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width | sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgc",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:MainDomain:Stylesheet:/style.css"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width | sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgd",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:MainDomain:Image:/img.png"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width | sec-ch-ua,sec-ch-ua-mobile,sec-ch-ua-platform"
+    ]
+  },
+  {
+    "id": "strg-akgj",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "hints:http2:MainDomain:Document:/save"
+    },
+    "args": [
+      "sec-ch-device-memory,sec-ch-dpr,sec-ch-prefers-color-scheme,sec-ch-prefers-reduced-motion,sec-ch-prefers-reduced-transparency,sec-ch-ua,sec-ch-ua-arch,sec-ch-ua-bitness,sec-ch-ua-full-version,sec-ch-ua-full-version-list,sec-ch-ua-mobile,sec-ch-ua-model,sec-ch-ua-platform,sec-ch-ua-platform-version,sec-ch-ua-wow64,sec-ch-viewport-height,sec-ch-viewport-width"
+    ]
+  },
+  {
+    "id": "strg-akgl",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "js.keys"
+    },
+    "args": [
+      "architecture,bitness,brands,fullVersionList,mobile,model,platform,platformVersion,uaFullVersion,wow64"
+    ]
+  },
+  {
+    "id": "strg-akgm",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "js.formFactors"
+    },
+    "args": [
+      "none"
+    ]
+  }
+]

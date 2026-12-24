@@ -224,7 +224,7 @@
     },
     "args": [
       65281,
-      "renegotiate"
+      "renegotiation_info"
     ]
   },
   {
@@ -236,7 +236,7 @@
     },
     "args": [
       18,
-      "signed_certificate_timestamps"
+      "signed_certificate_timestamp"
     ]
   },
   {
@@ -320,7 +320,7 @@
     },
     "args": [
       4588,
-      "UNKNOWN"
+      "X25519MLKEM768"
     ]
   },
   {
@@ -395,6 +395,26 @@
     ]
   },
   {
+    "id": "aord-ahnx",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "clientHello.extensions.supported_groups.order:X25519MLKEM768"
+    },
+    "args": [
+      [
+        [
+          "GREASE"
+        ],
+        [
+          "x25519",
+          "secp256r1",
+          "secp384r1"
+        ]
+      ]
+    ]
+  },
+  {
     "id": "numr-aacq",
     "checkName": "NumberCheck",
     "checkType": "Individual",
@@ -403,7 +423,27 @@
     },
     "args": [
       29,
-      "ecdh_x25519"
+      "x25519"
+    ]
+  },
+  {
+    "id": "aord-ahny",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "clientHello.extensions.supported_groups.order:x25519"
+    },
+    "args": [
+      [
+        [
+          "GREASE",
+          "X25519MLKEM768"
+        ],
+        [
+          "secp256r1",
+          "secp384r1"
+        ]
+      ]
     ]
   },
   {
@@ -419,6 +459,26 @@
     ]
   },
   {
+    "id": "aord-ahnz",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "clientHello.extensions.supported_groups.order:secp256r1"
+    },
+    "args": [
+      [
+        [
+          "GREASE",
+          "X25519MLKEM768",
+          "x25519"
+        ],
+        [
+          "secp384r1"
+        ]
+      ]
+    ]
+  },
+  {
     "id": "numr-aacs",
     "checkName": "NumberCheck",
     "checkType": "Individual",
@@ -431,14 +491,34 @@
     ]
   },
   {
-    "id": "strg-abwc",
-    "checkName": "StringCheck",
+    "id": "aord-ahoa",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "clientHello.extensions.supported_groups.order:secp384r1"
+    },
+    "args": [
+      [
+        [
+          "GREASE",
+          "X25519MLKEM768",
+          "x25519",
+          "secp256r1"
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "id": "numr-aacu",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.ec_point_formats"
     },
     "args": [
-      "uncompressed (0)"
+      0,
+      "uncompressed"
     ]
   },
   {
@@ -456,14 +536,15 @@
     ]
   },
   {
-    "id": "strg-abwd",
-    "checkName": "StringCheck",
+    "id": "numr-aacv",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.supported_versions"
     },
     "args": [
-      "TLS 1.3 (772)"
+      772,
+      "TLS 1.3"
     ]
   },
   {
@@ -485,14 +566,15 @@
     ]
   },
   {
-    "id": "strg-abwe",
-    "checkName": "StringCheck",
+    "id": "numr-aacw",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.supported_versions"
     },
     "args": [
-      "TLS 1.2 (771)"
+      771,
+      "TLS 1.2"
     ]
   },
   {
@@ -513,91 +595,99 @@
     ]
   },
   {
-    "id": "strg-abwh",
-    "checkName": "StringCheck",
+    "id": "numr-aacx",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.signature_algorithms"
     },
     "args": [
-      "ecdsa_secp256r1_sha256 (0x0403)"
+      1027,
+      "ecdsa_secp256r1_sha256"
     ]
   },
   {
-    "id": "strg-abwi",
-    "checkName": "StringCheck",
+    "id": "numr-aacy",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.signature_algorithms"
     },
     "args": [
-      "rsa_pss_rsae_sha256 (0x0804)"
+      2052,
+      "rsa_pss_rsae_sha256"
     ]
   },
   {
-    "id": "strg-abwj",
-    "checkName": "StringCheck",
+    "id": "numr-aacz",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.signature_algorithms"
     },
     "args": [
-      "rsa_pkcs1_sha256 (0x0401)"
+      1025,
+      "rsa_pkcs1_sha256"
     ]
   },
   {
-    "id": "strg-abwk",
-    "checkName": "StringCheck",
+    "id": "numr-aada",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.signature_algorithms"
     },
     "args": [
-      "ecdsa_secp384r1_sha384 (0x0503)"
+      1283,
+      "ecdsa_secp384r1_sha384"
     ]
   },
   {
-    "id": "strg-abwl",
-    "checkName": "StringCheck",
+    "id": "numr-aadb",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.signature_algorithms"
     },
     "args": [
-      "rsa_pss_rsae_sha384 (0x0805)"
+      2053,
+      "rsa_pss_rsae_sha384"
     ]
   },
   {
-    "id": "strg-abwm",
-    "checkName": "StringCheck",
+    "id": "numr-aadc",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.signature_algorithms"
     },
     "args": [
-      "rsa_pkcs1_sha384 (0x0501)"
+      1281,
+      "rsa_pkcs1_sha384"
     ]
   },
   {
-    "id": "strg-abwn",
-    "checkName": "StringCheck",
+    "id": "numr-aadd",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.signature_algorithms"
     },
     "args": [
-      "rsa_pss_rsae_sha512 (0x0806)"
+      2054,
+      "rsa_pss_rsae_sha512"
     ]
   },
   {
-    "id": "strg-abwo",
-    "checkName": "StringCheck",
+    "id": "numr-aade",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.signature_algorithms"
     },
     "args": [
-      "rsa_pkcs1_sha512 (0x0601)"
+      1537,
+      "rsa_pkcs1_sha512"
     ]
   },
   {
@@ -1153,93 +1243,26 @@
     ]
   },
   {
-    "id": "aord-aamn",
-    "checkName": "ArrayOrderIndexCheck",
+    "id": "bool-abqg",
+    "checkName": "BooleanCheck",
     "checkType": "Individual",
     "checkMeta": {
-      "path": "clientHello.extensions.supported_groups.order:X25519MLKEM768"
+      "path": "clientHello.extensions.isShuffled"
     },
     "args": [
-      [
-        [
-          "GREASE"
-        ],
-        [
-          "ecdh_x25519",
-          "secp256r1",
-          "secp384r1"
-        ]
-      ]
+      true
     ]
   },
   {
-    "id": "aord-aamo",
-    "checkName": "ArrayOrderIndexCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "clientHello.extensions.supported_groups.order:ecdh_x25519"
-    },
-    "args": [
-      [
-        [
-          "GREASE",
-          "X25519MLKEM768"
-        ],
-        [
-          "secp256r1",
-          "secp384r1"
-        ]
-      ]
-    ]
-  },
-  {
-    "id": "aord-aamp",
-    "checkName": "ArrayOrderIndexCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "clientHello.extensions.supported_groups.order:secp256r1"
-    },
-    "args": [
-      [
-        [
-          "GREASE",
-          "X25519MLKEM768",
-          "ecdh_x25519"
-        ],
-        [
-          "secp384r1"
-        ]
-      ]
-    ]
-  },
-  {
-    "id": "aord-aamq",
-    "checkName": "ArrayOrderIndexCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "clientHello.extensions.supported_groups.order:secp384r1"
-    },
-    "args": [
-      [
-        [
-          "GREASE",
-          "X25519MLKEM768",
-          "ecdh_x25519",
-          "secp256r1"
-        ],
-        []
-      ]
-    ]
-  },
-  {
-    "id": "strg-aamr",
-    "checkName": "StringCheck",
+    "id": "numr-aadf",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.signature_algorithms"
     },
     "args": [
-      "mldsa44 (0x0904)"
+      2308,
+      "mldsa44"
     ]
   },
   {
@@ -1270,14 +1293,15 @@
     ]
   },
   {
-    "id": "strg-aams",
-    "checkName": "StringCheck",
+    "id": "numr-aadg",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.signature_algorithms"
     },
     "args": [
-      "mldsa65 (0x0905)"
+      2309,
+      "mldsa65"
     ]
   },
   {
@@ -1308,14 +1332,15 @@
     ]
   },
   {
-    "id": "strg-aamt",
-    "checkName": "StringCheck",
+    "id": "numr-aadh",
+    "checkName": "NumberCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "clientHello.extensions.signature_algorithms"
     },
     "args": [
-      "mldsa87 (0x0906)"
+      2310,
+      "mldsa87"
     ]
   },
   {
@@ -1558,6 +1583,84 @@
         ],
         []
       ]
+    ]
+  },
+  {
+    "id": "strg-akhb",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "clientHello.ja4"
+    },
+    "args": [
+      "t13d1517h2_8daaf6152771_cb7bf5808d99"
+    ]
+  },
+  {
+    "id": "strg-akhc",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "clientHello.extensions.key_share"
+    },
+    "args": [
+      "GREASE:1,X25519MLKEM768:1216,x25519:32"
+    ]
+  },
+  {
+    "id": "strg-akhd",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "clientHello.extensions.application_settings.protocols"
+    },
+    "args": [
+      "h2"
+    ]
+  },
+  {
+    "id": "strg-akhe",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "clientHello.extensions.compress_certificate"
+    },
+    "args": [
+      "2"
+    ]
+  },
+  {
+    "id": "strg-akhf",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "clientHello.extensions.psk_key_exchange_modes"
+    },
+    "args": [
+      "1"
+    ]
+  },
+  {
+    "id": "numr-aadi",
+    "checkName": "NumberCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "clientHello.extensions.encrypted_client_hello.payloadLengthMod32"
+    },
+    "args": [
+      16,
+      null
+    ]
+  },
+  {
+    "id": "strg-akhg",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "clientHello.extensions.encrypted_client_hello"
+    },
+    "args": [
+      "type=0 kdf=1 aead=1 enc=32"
     ]
   },
   {
@@ -2025,6 +2128,17 @@
     ]
   },
   {
+    "id": "strg-akhh",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "clientHello.extensions.encrypted_client_hello"
+    },
+    "args": [
+      "type=0 kdf=1 aead=3 enc=32"
+    ]
+  },
+  {
     "id": "strg-aamo",
     "checkName": "StringCheck",
     "checkType": "Individual",
@@ -2033,85 +2147,6 @@
     },
     "args": [
       "0,5,10,11,13,16,18,23,27,35,43,45,51,17613,65037,65281"
-    ]
-  },
-  {
-    "id": "aord-aaec",
-    "checkName": "ArrayOrderIndexCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "clientHello.extensions.supported_groups.order:UNKNOWN"
-    },
-    "args": [
-      [
-        [
-          "GREASE"
-        ],
-        [
-          "ecdh_x25519",
-          "secp256r1",
-          "secp384r1"
-        ]
-      ]
-    ]
-  },
-  {
-    "id": "aord-aaed",
-    "checkName": "ArrayOrderIndexCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "clientHello.extensions.supported_groups.order:ecdh_x25519"
-    },
-    "args": [
-      [
-        [
-          "GREASE",
-          "UNKNOWN"
-        ],
-        [
-          "secp256r1",
-          "secp384r1"
-        ]
-      ]
-    ]
-  },
-  {
-    "id": "aord-aaee",
-    "checkName": "ArrayOrderIndexCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "clientHello.extensions.supported_groups.order:secp256r1"
-    },
-    "args": [
-      [
-        [
-          "GREASE",
-          "UNKNOWN",
-          "ecdh_x25519"
-        ],
-        [
-          "secp384r1"
-        ]
-      ]
-    ]
-  },
-  {
-    "id": "aord-aaef",
-    "checkName": "ArrayOrderIndexCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "clientHello.extensions.supported_groups.order:secp384r1"
-    },
-    "args": [
-      [
-        [
-          "GREASE",
-          "UNKNOWN",
-          "ecdh_x25519",
-          "secp256r1"
-        ],
-        []
-      ]
     ]
   },
   {

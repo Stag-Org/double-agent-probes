@@ -1,25 +1,29 @@
 [
   {
-    "id": "eval-aaaa",
-    "checkName": "ExpectedValueCheck",
+    "id": "evls-aaae",
+    "checkName": "ExpectedValuesCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "time-to-live"
     },
     "args": [
-      64,
+      [
+        64
+      ],
       64
     ]
   },
   {
-    "id": "eval-aaab",
-    "checkName": "ExpectedValueCheck",
+    "id": "evls-aaaf",
+    "checkName": "ExpectedValuesCheck",
     "checkType": "Individual",
     "checkMeta": {
       "path": "time-to-live"
     },
     "args": [
-      128,
+      [
+        128
+      ],
       128
     ]
   },
@@ -50,6 +54,34 @@
         65535
       ],
       64240
+    ]
+  },
+  {
+    "id": "evls-aaag",
+    "checkName": "ExpectedValuesCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "syn-options"
+    },
+    "args": [
+      [
+        "mss,nop,wscale,nop,nop,TS,sackOK,eol"
+      ],
+      "mss,nop,wscale,nop,nop,TS,sackOK,eol"
+    ]
+  },
+  {
+    "id": "evls-aaah",
+    "checkName": "ExpectedValuesCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "syn-options"
+    },
+    "args": [
+      [
+        "mss,nop,wscale,nop,nop,sackOK"
+      ],
+      "mss,nop,wscale,nop,nop,sackOK"
     ]
   }
 ]

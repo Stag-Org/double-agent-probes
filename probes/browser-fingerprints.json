@@ -1,16 +1,5 @@
 [
   {
-    "id": "gfng-aaaa",
-    "checkName": "UniqueFingerprintCheck",
-    "checkType": "OverTime",
-    "checkMeta": {
-      "path": "fingerprint-js"
-    },
-    "args": [
-      "711ff89fddd0cafa0b4bbbef6a2d5649"
-    ]
-  },
-  {
     "id": "sfng-aaaa",
     "checkName": "SessionFingerprintCheck",
     "checkType": "Individual",
@@ -22,6 +11,160 @@
         "711ff89fddd0cafa0b4bbbef6a2d5649",
         "711ff89fddd0cafa0b4bbbef6a2d5649"
       ]
+    ]
+  },
+  {
+    "id": "bool-abkk",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:screen.availWithinScreen"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abkl",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:memory.deviceMemoryIsPowerOfTwo"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abkm",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:cores.isPositiveInteger"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abko",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:gpu.vendorMatchesRenderer"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abkn",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:gpu.matchesOs"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "strg-ajxf",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:memory.jsHeapSizeLimit"
+    },
+    "args": [
+      "3760000000"
+    ]
+  },
+  {
+    "id": "bool-abkp",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:languages.firstIsLanguage"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abkq",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:intl.timeZoneMatchesOffset"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abkr",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:intl.localeMatchesLanguage"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abks",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:window.withinScreen"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abkt",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:window.innerWithinOuter"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abku",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:window.hasBrowserUi"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "bool-abkv",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "coherence:gpu.matchesOs"
+    },
+    "args": [
+      false
+    ]
+  },
+  {
+    "id": "gfng-aaaa",
+    "checkName": "UniqueFingerprintCheck",
+    "checkType": "OverTime",
+    "checkMeta": {
+      "path": "fingerprint-js"
+    },
+    "args": [
+      "711ff89fddd0cafa0b4bbbef6a2d5649"
     ]
   }
 ]

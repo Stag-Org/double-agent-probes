@@ -18,5 +18,12 @@
   "connectionWindowUpdate:NumberCheck:15663105": "numr-aaad",
   "frame.flags.END_HEADERS:BooleanCheck:value=true": "bool-aadh",
   "frame.flags.PADDED:BooleanCheck:value=false": "bool-aadi",
-  "frame.weight:NumberCheck:16": "numr-aaae"
+  "frame.weight:NumberCheck:16": "numr-aaae",
+  "settingsFrame:StringCheck:1:65536;2:0;4:6291456;6:262144": "strg-akgw",
+  "frame.priority.weight:NumberCheck:256": "numr-aabx",
+  "frame.priority.dependency:NumberCheck:0": "numr-aaby",
+  "frame.priority.exclusive:BooleanCheck:value=true": "bool-abqd",
+  "frame.pseudoHeaderOrder:StringCheck::method,:authority,:scheme,:path": "strg-akgx",
+  "akamaiFingerprint:StringCheck:1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p": "strg-akgy",
+  "openingFrames:StringCheck:SETTINGS,WINDOW_UPDATE,HEADERS:1,SETTINGS(ACK)": "strg-akgz"
 }

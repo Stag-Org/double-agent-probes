@@ -12,6 +12,12 @@
     "pluginId": "browser-codecs"
   },
   {
+    "id": "media-capabilities",
+    "key": "med",
+    "name": "Media Capabilities",
+    "pluginId": "browser-codecs"
+  },
+  {
     "id": "document-object-model",
     "key": "dom",
     "name": "Document Object Model",
@@ -22,6 +28,24 @@
     "key": "fng",
     "name": "Fingerprints",
     "pluginId": "browser-fingerprints"
+  },
+  {
+    "id": "fonts",
+    "key": "fnt",
+    "name": "Fonts",
+    "pluginId": "browser-fonts"
+  },
+  {
+    "id": "speech-voices",
+    "key": "spc",
+    "name": "Speech Voices",
+    "pluginId": "browser-speech"
+  },
+  {
+    "id": "webrtc-addresses",
+    "key": "rtc",
+    "name": "WebRTC Addresses",
+    "pluginId": "browser-webrtc"
   },
   {
     "id": "asset-headers",
@@ -42,6 +66,12 @@
     "pluginId": "http-basic-headers"
   },
   {
+    "id": "user-agent-hints",
+    "key": "uah",
+    "name": "User Agent Hints",
+    "pluginId": "http-ua-hints"
+  },
+  {
     "id": "websocket-headers",
     "key": "wsh",
     "name": "Websocket Headers",
@@ -60,6 +90,18 @@
     "pluginId": "http2-session"
   },
   {
+    "id": "http3-upgrade",
+    "key": "h3u",
+    "name": "HTTP/3 Upgrade",
+    "pluginId": "http3-upgrade"
+  },
+  {
+    "id": "ip-location",
+    "key": "ipl",
+    "name": "IP Location",
+    "pluginId": "ip-location"
+  },
+  {
     "id": "time-to-live",
     "key": "ttl",
     "name": "Time-to-Live",
@@ -69,6 +111,12 @@
     "id": "window-size",
     "key": "wns",
     "name": "Window Size",
+    "pluginId": "tcp"
+  },
+  {
+    "id": "tcp-options",
+    "key": "top",
+    "name": "TCP Options",
     "pluginId": "tcp"
   },
   {

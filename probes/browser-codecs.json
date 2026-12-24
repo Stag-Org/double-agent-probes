@@ -1637,5 +1637,445 @@
     "args": [
       "48000-audio/telephone-event"
     ]
+  },
+  {
+    "id": "strg-aaaa",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.decoding.h264-1080p"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=true"
+    ]
+  },
+  {
+    "id": "strg-aaab",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.decoding.hevc-1080p"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=true"
+    ]
+  },
+  {
+    "id": "strg-aaac",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.decoding.vp9-1080p"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=true"
+    ]
+  },
+  {
+    "id": "strg-aaam",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoDecoder.hevc"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaar",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoEncoder.hevc"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaav",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoEncoder.h264-hardware"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaad",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.decoding.av1-1080p"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=false"
+    ]
+  },
+  {
+    "id": "strg-aaae",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.decoding.aac"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=true"
+    ]
+  },
+  {
+    "id": "strg-aaaf",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.decoding.opus"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=true"
+    ]
+  },
+  {
+    "id": "strg-aaag",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.decoding.flac"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=true"
+    ]
+  },
+  {
+    "id": "strg-aaah",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.encoding.webrtc-h264"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=false"
+    ]
+  },
+  {
+    "id": "strg-aaai",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.encoding.webrtc-vp8"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=false"
+    ]
+  },
+  {
+    "id": "strg-aaaj",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.encoding.webrtc-vp9"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=false"
+    ]
+  },
+  {
+    "id": "strg-aaak",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.encoding.webrtc-av1"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=false"
+    ]
+  },
+  {
+    "id": "strg-aaal",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoDecoder.h264"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaan",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoDecoder.vp8"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaao",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoDecoder.vp9"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaap",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoDecoder.av1"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaaq",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoEncoder.h264"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaas",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoEncoder.vp8"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaat",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoEncoder.vp9"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaau",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoEncoder.av1"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaaw",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.AudioDecoder.aac"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaax",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.AudioDecoder.opus"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaay",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.AudioDecoder.flac"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaaz",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.AudioDecoder.mp3"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aaba",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.AudioEncoder.aac"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aabb",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.AudioEncoder.opus"
+    },
+    "args": [
+      "true"
+    ]
+  },
+  {
+    "id": "strg-aabc",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "keySystems.clearkey"
+    },
+    "args": [
+      "supported;org.w3.clearkey"
+    ]
+  },
+  {
+    "id": "strg-aabd",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "keySystems.widevine"
+    },
+    "args": [
+      "supported;com.widevine.alpha"
+    ]
+  },
+  {
+    "id": "strg-aabe",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "keySystems.widevine-hardware"
+    },
+    "args": [
+      "error: NotSupportedError"
+    ]
+  },
+  {
+    "id": "strg-aabf",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "keySystems.playready"
+    },
+    "args": [
+      "error: NotSupportedError"
+    ]
+  },
+  {
+    "id": "strg-aabg",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "keySystems.fairplay"
+    },
+    "args": [
+      "error: NotSupportedError"
+    ]
+  },
+  {
+    "id": "strg-aabh",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.decoding.av1-1080p"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=true"
+    ]
+  },
+  {
+    "id": "strg-aabi",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.decoding.h264-1080p"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=false"
+    ]
+  },
+  {
+    "id": "strg-aabj",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.decoding.hevc-1080p"
+    },
+    "args": [
+      "supported=false;smooth=false;powerEfficient=false"
+    ]
+  },
+  {
+    "id": "strg-aabk",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "mediaCapabilities.decoding.vp9-1080p"
+    },
+    "args": [
+      "supported=true;smooth=true;powerEfficient=false"
+    ]
+  },
+  {
+    "id": "strg-aabl",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoDecoder.hevc"
+    },
+    "args": [
+      "false"
+    ]
+  },
+  {
+    "id": "strg-aabm",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoEncoder.hevc"
+    },
+    "args": [
+      "false"
+    ]
+  },
+  {
+    "id": "strg-aabn",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webCodecs.VideoEncoder.h264-hardware"
+    },
+    "args": [
+      "false"
+    ]
   }
 ]

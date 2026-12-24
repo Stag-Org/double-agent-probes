@@ -1,0 +1,98 @@
+[
+  {
+    "id": "h3u-1001",
+    "layerId": "http3-upgrade",
+    "checkType": "Individual",
+    "userAgentIds": [
+      "mac-os-13--chrome-158-0"
+    ],
+    "matcher": "PositiveMatcher",
+    "scorer": "DiffGradient",
+    "probeIds": [
+      "bool-abqe",
+      "strg-akha"
+    ]
+  },
+  {
+    "id": "h3u-1002",
+    "layerId": "http3-upgrade",
+    "checkType": "Individual",
+    "userAgentIds": [
+      "mac-os-14--chrome-158-0"
+    ],
+    "matcher": "PositiveMatcher",
+    "scorer": "DiffGradient",
+    "probeIds": [
+      "bool-abqe",
+      "strg-akha"
+    ]
+  },
+  {
+    "id": "h3u-1003",
+    "layerId": "http3-upgrade",
+    "checkType": "Individual",
+    "userAgentIds": [
+      "mac-os-15--chrome-158-0"
+    ],
+    "matcher": "PositiveMatcher",
+    "scorer": "DiffGradient",
+    "probeIds": [
+      "bool-abqe",
+      "strg-akha"
+    ]
+  },
+  {
+    "id": "h3u-1004",
+    "layerId": "http3-upgrade",
+    "checkType": "Individual",
+    "userAgentIds": [
+      "mac-os-26--chrome-158-0"
+    ],
+    "matcher": "PositiveMatcher",
+    "scorer": "DiffGradient",
+    "probeIds": [
+      "bool-abqe",
+      "strg-akha"
+    ]
+  },
+  {
+    "id": "h3u-1005",
+    "layerId": "http3-upgrade",
+    "checkType": "Individual",
+    "userAgentIds": [
+      "mac-os-27--chrome-158-0"
+    ],
+    "matcher": "PositiveMatcher",
+    "scorer": "DiffGradient",
+    "probeIds": [
+      "bool-abqe",
+      "strg-akha"
+    ]
+  },
+  {
+    "id": "h3u-1006",
+    "layerId": "http3-upgrade",
+    "checkType": "Individual",
+    "userAgentIds": [
+      "windows-10--chrome-158-0"
+    ],
+    "matcher": "PositiveMatcher",
+    "scorer": "DiffGradient",
+    "probeIds": [
+      "bool-abqf"
+    ]
+  },
+  {
+    "id": "h3u-1007",
+    "layerId": "http3-upgrade",
+    "checkType": "Individual",
+    "userAgentIds": [
+      "windows-11--chrome-158-0"
+    ],
+    "matcher": "PositiveMatcher",
+    "scorer": "DiffGradient",
+    "probeIds": [
+      "bool-abqf"
+    ]
+  }
+]

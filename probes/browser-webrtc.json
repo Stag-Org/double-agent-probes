@@ -1,0 +1,43 @@
+[
+  {
+    "id": "strg-akfr",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webrtc.hostCandidates"
+    },
+    "args": [
+      "mdns"
+    ]
+  },
+  {
+    "id": "evls-aaaa",
+    "checkName": "ExpectedValuesCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webrtc.publicAddress"
+    },
+    "args": [
+      [
+        "matches-connection",
+        "none"
+      ],
+      "matches-connection"
+    ]
+  },
+  {
+    "id": "evls-aaab",
+    "checkName": "ExpectedValuesCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "webrtc.stunServerAddress"
+    },
+    "args": [
+      [
+        "matches-candidate",
+        "not-seen"
+      ],
+      "matches-candidate"
+    ]
+  }
+]

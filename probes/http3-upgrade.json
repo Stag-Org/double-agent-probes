@@ -1,0 +1,35 @@
+[
+  {
+    "id": "bool-abqe",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "h3.attempted"
+    },
+    "args": [
+      true
+    ]
+  },
+  {
+    "id": "strg-akha",
+    "checkName": "StringCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "h3.quicVersion"
+    },
+    "args": [
+      "00000001"
+    ]
+  },
+  {
+    "id": "bool-abqf",
+    "checkName": "BooleanCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "h3.attempted"
+    },
+    "args": [
+      false
+    ]
+  }
+]

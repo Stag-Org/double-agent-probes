@@ -1,0 +1,5 @@
+{
+  "webrtc.hostCandidates:StringCheck:mdns": "strg-akfr",
+  "webrtc.publicAddress:ExpectedValuesCheck:matches-connection,none": "evls-aaaa",
+  "webrtc.stunServerAddress:ExpectedValuesCheck:matches-candidate,not-seen": "evls-aaab"
+}

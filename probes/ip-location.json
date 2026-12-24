@@ -1,0 +1,33 @@
+[
+  {
+    "id": "evls-aaac",
+    "checkName": "ExpectedValuesCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "ip.timeZone"
+    },
+    "args": [
+      [
+        "matches-ip",
+        "unknown"
+      ],
+      "matches-ip"
+    ]
+  },
+  {
+    "id": "evls-aaad",
+    "checkName": "ExpectedValuesCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "ip.language"
+    },
+    "args": [
+      [
+        "matches-ip-country",
+        "english",
+        "unknown"
+      ],
+      "matches-ip-country"
+    ]
+  }
+]

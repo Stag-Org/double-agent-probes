@@ -1,5 +1,257 @@
 [
   {
+    "id": "strc-aadr",
+    "checkName": "StringCaseCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "accept",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      "Accept"
+    ]
+  },
+  {
+    "id": "strc-aads",
+    "checkName": "StringCaseCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "via",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      "Via"
+    ]
+  },
+  {
+    "id": "strc-aadt",
+    "checkName": "StringCaseCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "x-forwarded-for",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      "X-Forwarded-For"
+    ]
+  },
+  {
+    "id": "aord-adyk",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "headers:none:WebsocketUpgrade:direct:nocookie:host",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        [],
+        [
+          "user-agent",
+          "accept-encoding",
+          "accept",
+          "via",
+          "cache-control",
+          "connection"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "aord-adyl",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "headers:none:WebsocketUpgrade:direct:nocookie:user-agent",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        [
+          "host"
+        ],
+        [
+          "accept-encoding",
+          "accept",
+          "via",
+          "cache-control",
+          "connection"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "aord-adym",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "headers:none:WebsocketUpgrade:direct:nocookie:accept-encoding",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        [
+          "host",
+          "user-agent"
+        ],
+        [
+          "accept",
+          "via",
+          "cache-control",
+          "connection"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "aord-adyn",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "headers:none:WebsocketUpgrade:direct:nocookie:accept",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        [
+          "host",
+          "user-agent",
+          "accept-encoding"
+        ],
+        [
+          "via",
+          "cache-control",
+          "connection"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "aord-adyo",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "headers:none:WebsocketUpgrade:direct:nocookie:via",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        [
+          "host",
+          "user-agent",
+          "accept-encoding",
+          "accept"
+        ],
+        [
+          "cache-control",
+          "connection"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "aord-adyp",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "headers:none:WebsocketUpgrade:direct:nocookie:cache-control",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        [
+          "host",
+          "user-agent",
+          "accept-encoding",
+          "accept",
+          "via"
+        ],
+        [
+          "connection"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "aord-adyq",
+    "checkName": "ArrayOrderIndexCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "headers:none:WebsocketUpgrade:direct:nocookie:connection",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        [
+          "host",
+          "user-agent",
+          "accept-encoding",
+          "accept",
+          "via",
+          "cache-control"
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "id": "dval-aavi",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "WebsocketUpgrade:connection",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "Upgrade",
+        "keep-alive"
+      ]
+    ]
+  },
+  {
+    "id": "dval-aavj",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "WebsocketUpgrade:accept-encoding",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "gzip, deflate",
+        "gzip, deflate, zstd"
+      ]
+    ]
+  },
+  {
+    "id": "dval-aavk",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "WebsocketUpgrade:accept",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "*/*"
+      ]
+    ]
+  },
+  {
     "id": "strc-aafk",
     "checkName": "StringCaseCheck",
     "checkType": "Individual",
@@ -2388,21 +2640,6 @@
     ]
   },
   {
-    "id": "dval-aalz",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "WebsocketUpgrade:connection",
-      "protocol": "http",
-      "httpMethod": "GET"
-    },
-    "args": [
-      [
-        "Upgrade"
-      ]
-    ]
-  },
-  {
     "id": "dval-aama",
     "checkName": "DefaultValueCheck",
     "checkType": "Individual",
@@ -2429,21 +2666,6 @@
     "args": [
       [
         "13"
-      ]
-    ]
-  },
-  {
-    "id": "dval-aamc",
-    "checkName": "DefaultValueCheck",
-    "checkType": "Individual",
-    "checkMeta": {
-      "path": "WebsocketUpgrade:accept-encoding",
-      "protocol": "http",
-      "httpMethod": "GET"
-    },
-    "args": [
-      [
-        "gzip, deflate"
       ]
     ]
   },
@@ -2564,6 +2786,36 @@
     "args": [
       [
         "permessage-deflate; client_max_window_bits"
+      ]
+    ]
+  },
+  {
+    "id": "dval-aalz",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "WebsocketUpgrade:connection",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "Upgrade"
+      ]
+    ]
+  },
+  {
+    "id": "dval-aamc",
+    "checkName": "DefaultValueCheck",
+    "checkType": "Individual",
+    "checkMeta": {
+      "path": "WebsocketUpgrade:accept-encoding",
+      "protocol": "http",
+      "httpMethod": "GET"
+    },
+    "args": [
+      [
+        "gzip, deflate"
       ]
     ]
   }
